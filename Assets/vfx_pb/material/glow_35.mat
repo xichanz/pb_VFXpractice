@@ -24,6 +24,7 @@ Material:
   - _IFADDTEXCOLOR_ON
   - _IFADDTEX_ON
   - _IFDISSOLVECOLOR_ON
+  - _MAINTEX_AR_ON
   - _MASKALPHARA_ON
   - _MASKPLUSAR_ON
   - _VTOAR_ON
@@ -31,7 +32,7 @@ Material:
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
+  m_CustomRenderQueue: 3000
   stringTagMap: {}
   disabledShaderPasses: []
   m_LockedProperties: 
@@ -241,7 +242,7 @@ Material:
     - _IfStaticNormal: 0
     - _IfVAT: 0
     - _LightScale: 0
-    - _MainAlpha: 1
+    - _MainAlpha: 100
     - _MainOffsetUC1: 0
     - _MainOffsetUC2: 0
     - _MainOffsetVC1: 0
@@ -250,7 +251,7 @@ Material:
     - _MainTexUVS: 0
     - _MainTex_Uspeed: 0
     - _MainTex_Vspeed: 0
-    - _MainTex_ar: 0
+    - _MainTex_ar: 1
     - _MainTex_rotat: 0
     - _MaintexC: 0
     - _MaintexCV: 0
