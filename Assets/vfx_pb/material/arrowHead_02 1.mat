@@ -23,6 +23,7 @@ Material:
   - _DISTORTTEXAR_ON
   - _IFADDTEXCOLOR_ON
   - _IFDISSOLVECOLOR_ON
+  - _MAINTEX_AR_ON
   - _MASKALPHARA_ON
   - _MASKPLUSAR_ON
   - _VTOAR_ON
@@ -82,7 +83,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: 87443b2ee2639e545b22e32016029815, type: 3}
+        m_Texture: {fileID: 2800000, guid: 72427aab2fa43d34db1154a87cb0c935, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MaskPlusTex:
@@ -249,8 +250,8 @@ Material:
     - _MainTexUVS: 0
     - _MainTex_Uspeed: 0
     - _MainTex_Vspeed: 0
-    - _MainTex_ar: 0
-    - _MainTex_rotat: 90
+    - _MainTex_ar: 1
+    - _MainTex_rotat: 180
     - _MaintexC: 0
     - _MaintexCV: 0
     - _MaskAlphaRA: 1
